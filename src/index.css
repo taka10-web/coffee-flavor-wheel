@@ -1,13 +1,20 @@
-:root {
-  /* Dark theme */
+/* ===== Dark theme (default) ===== */
+:root,
+[data-theme="dark"] {
   --bg-primary: #0a0a0a;
   --bg-secondary: #1a1a2e;
   --bg-gradient: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+  --ambient-1: rgba(96, 165, 250, 0.15);
+  --ambient-2: rgba(139, 92, 246, 0.12);
+  --ambient-3: rgba(52, 211, 153, 0.07);
 
   /* Glass */
-  --glass-bg: rgba(255, 255, 255, 0.08);
-  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-bg: rgba(255, 255, 255, 0.10);
+  --glass-border: rgba(255, 255, 255, 0.18);
   --glass-blur: 20px;
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  --glass-inset: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  --sheet-bg: rgba(18, 18, 32, 0.95);
 
   /* Text */
   --text-primary: rgba(255, 255, 255, 0.92);
@@ -22,6 +29,14 @@
   --select-ring: rgba(255, 255, 255, 0.85);
   --select-glow: rgba(255, 255, 255, 0.12);
 
+  /* Surfaces */
+  --surface-hover: rgba(255, 255, 255, 0.10);
+  --surface-subtle: rgba(255, 255, 255, 0.06);
+  --surface-border: rgba(255, 255, 255, 0.10);
+  --handle-bg: rgba(255, 255, 255, 0.25);
+  --scrollbar-thumb: rgba(255, 255, 255, 0.15);
+  --backdrop-bg: rgba(0, 0, 0, 0.4);
+
   /* Spacing */
   --header-height: 56px;
   --chipbar-height: 52px;
@@ -35,6 +50,40 @@
   --font-sans: 'Inter', 'Noto Sans JP', system-ui, -apple-system, sans-serif;
 }
 
+/* ===== Light theme ===== */
+[data-theme="light"] {
+  --bg-primary: #f5f0eb;
+  --bg-secondary: #ebe3da;
+  --bg-gradient: linear-gradient(135deg, #f5f0eb 0%, #ebe3da 100%);
+  --ambient-1: rgba(232, 155, 58, 0.10);
+  --ambient-2: rgba(181, 103, 164, 0.06);
+  --ambient-3: rgba(90, 140, 60, 0.05);
+
+  --glass-bg: rgba(255, 255, 255, 0.65);
+  --glass-border: rgba(0, 0, 0, 0.10);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
+  --glass-inset: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  --sheet-bg: rgba(255, 255, 255, 0.96);
+
+  --text-primary: rgba(40, 28, 18, 0.92);
+  --text-secondary: rgba(40, 28, 18, 0.6);
+  --text-muted: rgba(40, 28, 18, 0.38);
+
+  --accent: #2563eb;
+  --accent-dim: rgba(37, 99, 235, 0.12);
+
+  --select-ring: rgba(40, 28, 18, 0.7);
+  --select-glow: rgba(40, 28, 18, 0.08);
+
+  --surface-hover: rgba(0, 0, 0, 0.06);
+  --surface-subtle: rgba(0, 0, 0, 0.04);
+  --surface-border: rgba(0, 0, 0, 0.08);
+  --handle-bg: rgba(0, 0, 0, 0.18);
+  --scrollbar-thumb: rgba(0, 0, 0, 0.15);
+  --backdrop-bg: rgba(0, 0, 0, 0.25);
+}
+
+/* ===== Reset ===== */
 *,
 *::before,
 *::after {
@@ -50,7 +99,11 @@ html {
 
 body {
   font-family: var(--font-sans);
-  background: var(--bg-gradient);
+  background:
+    radial-gradient(ellipse at 15% 15%, var(--ambient-1) 0%, transparent 50%),
+    radial-gradient(ellipse at 85% 80%, var(--ambient-2) 0%, transparent 50%),
+    radial-gradient(ellipse at 55% 40%, var(--ambient-3) 0%, transparent 40%),
+    var(--bg-gradient);
   color: var(--text-primary);
   min-height: 100dvh;
   overflow: hidden;
@@ -94,7 +147,7 @@ a {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.15);
+  background: var(--scrollbar-thumb);
   border-radius: 2px;
 }
 

@@ -3,7 +3,7 @@
   position: fixed;
   inset: 0;
   z-index: 200;
-  background: rgba(0, 0, 0, 0.4);
+  background: var(--backdrop-bg);
   animation: fadeIn 200ms ease-out;
 }
 
@@ -17,11 +17,12 @@
   left: 0;
   right: 0;
   max-height: 60vh;
-  background: rgba(18, 18, 32, 0.97);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: var(--sheet-bg);
+  backdrop-filter: blur(24px) saturate(1.4);
+  -webkit-backdrop-filter: blur(24px) saturate(1.4);
   border-top: 1px solid var(--glass-border);
   border-radius: 20px 20px 0 0;
+  box-shadow: 0 -8px 32px rgba(0, 0, 0, 0.15), var(--glass-inset);
   overflow-y: auto;
   animation: slideUp 250ms ease-out;
   transition: transform 60ms linear;
@@ -35,7 +36,7 @@
 .bottom-sheet-handle {
   width: 36px;
   height: 4px;
-  background: rgba(255, 255, 255, 0.25);
+  background: var(--handle-bg);
   border-radius: 2px;
   margin: 10px auto 4px;
 }
@@ -47,9 +48,10 @@
   height: 100%;
   overflow-y: auto;
   background: var(--glass-bg);
-  backdrop-filter: blur(var(--glass-blur));
-  -webkit-backdrop-filter: blur(var(--glass-blur));
+  backdrop-filter: blur(var(--glass-blur)) saturate(1.3);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.3);
   border-left: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
   padding: 20px;
 }
 
@@ -155,8 +157,8 @@
 .detail-tag {
   font-size: 12px;
   padding: 4px 10px;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
   border-radius: 16px;
   color: var(--text-secondary);
 }
@@ -167,14 +169,14 @@
 }
 
 .detail-tag--clickable:hover {
-  background: rgba(255, 255, 255, 0.12);
+  background: var(--surface-hover);
   color: var(--text-primary);
 }
 
 /* Tip */
 .detail-tip {
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
   border-radius: 12px;
   padding: 12px 14px;
 }
@@ -200,6 +202,25 @@
   margin-right: 8px;
 }
 
+/* Lexicon text */
+.detail-lexicon-text {
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.detail-lexicon-tip {
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.detail-lexicon-tip .detail-section-label {
+  color: var(--accent);
+}
+
 /* Select button */
 .detail-select-btn {
   width: 100%;
@@ -209,13 +230,13 @@
   font-size: 14px;
   font-weight: 500;
   color: var(--text-primary);
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
   transition: background 150ms;
 }
 
 .detail-select-btn:hover {
-  background: rgba(255, 255, 255, 0.14);
+  background: var(--surface-hover);
 }
 
 .detail-select-btn--active {

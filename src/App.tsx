@@ -4,6 +4,8 @@ import { FlavorWheel } from "./components/FlavorWheel/FlavorWheel";
 import { ChipBar } from "./components/ChipBar/ChipBar";
 import { BottomSheet } from "./components/Detail/BottomSheet";
 import { SidePanel } from "./components/Detail/SidePanel";
+import { LexiconPage } from "./components/Lexicon/LexiconPage";
+import { useFlavorStore } from "./store/useFlavorStore";
 import { BP_DESKTOP } from "./utils/constants";
 import "./App.css";
 
@@ -24,23 +26,35 @@ function useIsDesktop() {
 
 function App() {
   const isDesktop = useIsDesktop();
+  const theme = useFlavorStore((s) => s.theme);
+  const viewMode = useFlavorStore((s) => s.viewMode);
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+  }, [theme]);
 
   return (
     <div className="app">
       <Header />
 
-      <div className="app-body">
-        <div className="app-layout">
-          <div className="wheel-area">
-            <FlavorWheel />
+      {viewMode === "lexicon" ? (
+        <LexiconPage />
+      ) : (
+        <>
+          <div className="app-body">
+            <div className="app-layout">
+              <div className="wheel-area">
+                <FlavorWheel />
+              </div>
+              {isDesktop && <SidePanel />}
+            </div>
+
+            {!isDesktop && <ChipBar />}
           </div>
-          {isDesktop && <SidePanel />}
-        </div>
 
-        {!isDesktop && <ChipBar />}
-      </div>
-
-      {!isDesktop && <BottomSheet />}
+          {!isDesktop && <BottomSheet />}
+        </>
+      )}
     </div>
   );
 }

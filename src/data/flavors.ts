@@ -4,14 +4,14 @@ export const flavors: FlavorNode[] = [
   // ============================================================
   // L1: Fruity
   // ============================================================
-  { id: "fruity", level: 1, parent_id: null, name_ja: "フルーティー", name_en: "Fruity", synonyms: ["果実感", "フルーツ"], color: "#e74c8b" },
+  { id: "fruity", level: 1, parent_id: null, name_ja: "フルーティー", name_en: "Fruity", synonyms: ["果実感", "フルーツ"], color: "#E6345A" },
 
   // L2
-  { id: "berry", level: 2, parent_id: "fruity", name_ja: "ベリー", name_en: "Berry", synonyms: ["漿果"], color: "#c2185b" },
-  { id: "citrus", level: 2, parent_id: "fruity", name_ja: "シトラス", name_en: "Citrus", synonyms: ["柑橘"], color: "#ff6090" },
-  { id: "stone-fruit", level: 2, parent_id: "fruity", name_ja: "ストーンフルーツ", name_en: "Stone Fruit", synonyms: ["核果"], color: "#e91e63" },
-  { id: "tropical", level: 2, parent_id: "fruity", name_ja: "トロピカル", name_en: "Tropical", synonyms: ["南国フルーツ"], color: "#f06292" },
-  { id: "dried-fruit", level: 2, parent_id: "fruity", name_ja: "ドライフルーツ", name_en: "Dried Fruit", synonyms: ["乾燥果実"], color: "#ad1457" },
+  { id: "berry", level: 2, parent_id: "fruity", name_ja: "ベリー", name_en: "Berry", synonyms: ["漿果"], color: "#C41E56" },
+  { id: "citrus", level: 2, parent_id: "fruity", name_ja: "シトラス", name_en: "Citrus", synonyms: ["柑橘"], color: "#E87040" },
+  { id: "stone-fruit", level: 2, parent_id: "fruity", name_ja: "ストーンフルーツ", name_en: "Stone Fruit", synonyms: ["核果"], color: "#E8505B" },
+  { id: "tropical", level: 2, parent_id: "fruity", name_ja: "トロピカル", name_en: "Tropical", synonyms: ["南国フルーツ"], color: "#F5A623" },
+  { id: "dried-fruit", level: 2, parent_id: "fruity", name_ja: "ドライフルーツ", name_en: "Dried Fruit", synonyms: ["乾燥果実"], color: "#A83250" },
 
   // L3 — Berry
   { id: "strawberry", level: 3, parent_id: "berry", name_ja: "ストロベリー", name_en: "Strawberry", synonyms: ["いちご", "苺"] },
@@ -49,12 +49,12 @@ export const flavors: FlavorNode[] = [
   // ============================================================
   // L1: Floral
   // ============================================================
-  { id: "floral", level: 1, parent_id: null, name_ja: "フローラル", name_en: "Floral", synonyms: ["花", "花のような"], color: "#ab47bc" },
+  { id: "floral", level: 1, parent_id: null, name_ja: "フローラル", name_en: "Floral", synonyms: ["花", "花のような"], color: "#B567A4" },
 
   // L2
-  { id: "jasmine-like", level: 2, parent_id: "floral", name_ja: "ジャスミン系", name_en: "Jasmine-like", synonyms: [], color: "#ba68c8" },
-  { id: "rose-like", level: 2, parent_id: "floral", name_ja: "ローズ系", name_en: "Rose-like", synonyms: [], color: "#9c27b0" },
-  { id: "herbal-floral", level: 2, parent_id: "floral", name_ja: "ハーブ花系", name_en: "Herbal Floral", synonyms: [], color: "#8e24aa" },
+  { id: "jasmine-like", level: 2, parent_id: "floral", name_ja: "ジャスミン系", name_en: "Jasmine-like", synonyms: [], color: "#C77DB8" },
+  { id: "rose-like", level: 2, parent_id: "floral", name_ja: "ローズ系", name_en: "Rose-like", synonyms: [], color: "#D4699C" },
+  { id: "herbal-floral", level: 2, parent_id: "floral", name_ja: "ハーブ花系", name_en: "Herbal Floral", synonyms: [], color: "#9968B5" },
 
   // L3 — Jasmine-like
   { id: "jasmine", level: 3, parent_id: "jasmine-like", name_ja: "ジャスミン", name_en: "Jasmine", synonyms: ["茉莉花"] },
@@ -74,13 +74,13 @@ export const flavors: FlavorNode[] = [
   // ============================================================
   // L1: Sweet
   // ============================================================
-  { id: "sweet", level: 1, parent_id: null, name_ja: "スウィート", name_en: "Sweet", synonyms: ["甘い", "甘味"], color: "#ff9800" },
+  { id: "sweet", level: 1, parent_id: null, name_ja: "スウィート", name_en: "Sweet", synonyms: ["甘い", "甘味"], color: "#E89B3A" },
 
   // L2
-  { id: "brown-sugar", level: 2, parent_id: "sweet", name_ja: "ブラウンシュガー系", name_en: "Brown Sugar", synonyms: ["黒糖"], color: "#ef6c00" },
-  { id: "caramel-like", level: 2, parent_id: "sweet", name_ja: "キャラメル系", name_en: "Caramel-like", synonyms: [], color: "#f57c00" },
-  { id: "honey-like", level: 2, parent_id: "sweet", name_ja: "ハニー系", name_en: "Honey-like", synonyms: [], color: "#ff8f00" },
-  { id: "vanilla-like", level: 2, parent_id: "sweet", name_ja: "バニラ系", name_en: "Vanilla-like", synonyms: [], color: "#ffa726" },
+  { id: "brown-sugar", level: 2, parent_id: "sweet", name_ja: "ブラウンシュガー系", name_en: "Brown Sugar", synonyms: ["黒糖"], color: "#C87E2A" },
+  { id: "caramel-like", level: 2, parent_id: "sweet", name_ja: "キャラメル系", name_en: "Caramel-like", synonyms: [], color: "#D49438" },
+  { id: "honey-like", level: 2, parent_id: "sweet", name_ja: "ハニー系", name_en: "Honey-like", synonyms: [], color: "#E8B44C" },
+  { id: "vanilla-like", level: 2, parent_id: "sweet", name_ja: "バニラ系", name_en: "Vanilla-like", synonyms: [], color: "#F0CD68" },
 
   // L3 — Brown Sugar
   { id: "muscovado", level: 3, parent_id: "brown-sugar", name_ja: "マスコバド糖", name_en: "Muscovado", synonyms: ["黒砂糖"] },
@@ -104,12 +104,12 @@ export const flavors: FlavorNode[] = [
   // ============================================================
   // L1: Nutty & Chocolaty
   // ============================================================
-  { id: "nutty-chocolaty", level: 1, parent_id: null, name_ja: "ナッツ & チョコレート", name_en: "Nutty & Chocolaty", synonyms: ["ナッティ", "チョコ"], color: "#8d6e63" },
+  { id: "nutty-chocolaty", level: 1, parent_id: null, name_ja: "ナッツ & チョコレート", name_en: "Nutty & Chocolaty", synonyms: ["ナッティ", "チョコ"], color: "#A07855" },
 
   // L2
-  { id: "nutty", level: 2, parent_id: "nutty-chocolaty", name_ja: "ナッツ", name_en: "Nutty", synonyms: [], color: "#795548" },
-  { id: "chocolaty", level: 2, parent_id: "nutty-chocolaty", name_ja: "チョコレート", name_en: "Chocolaty", synonyms: ["ショコラ"], color: "#6d4c41" },
-  { id: "cocoa-like", level: 2, parent_id: "nutty-chocolaty", name_ja: "ココア系", name_en: "Cocoa-like", synonyms: [], color: "#5d4037" },
+  { id: "nutty", level: 2, parent_id: "nutty-chocolaty", name_ja: "ナッツ", name_en: "Nutty", synonyms: [], color: "#B8916A" },
+  { id: "chocolaty", level: 2, parent_id: "nutty-chocolaty", name_ja: "チョコレート", name_en: "Chocolaty", synonyms: ["ショコラ"], color: "#7B5134" },
+  { id: "cocoa-like", level: 2, parent_id: "nutty-chocolaty", name_ja: "ココア系", name_en: "Cocoa-like", synonyms: [], color: "#5D3A24" },
 
   // L3 — Nutty
   { id: "almond", level: 3, parent_id: "nutty", name_ja: "アーモンド", name_en: "Almond", synonyms: [] },
@@ -130,12 +130,12 @@ export const flavors: FlavorNode[] = [
   // ============================================================
   // L1: Roasted
   // ============================================================
-  { id: "roasted", level: 1, parent_id: null, name_ja: "ロースト", name_en: "Roasted", synonyms: ["焙煎", "焦げ"], color: "#d84315" },
+  { id: "roasted", level: 1, parent_id: null, name_ja: "ロースト", name_en: "Roasted", synonyms: ["焙煎", "焦げ"], color: "#8B3A2A" },
 
   // L2
-  { id: "toasty", level: 2, parent_id: "roasted", name_ja: "トースト系", name_en: "Toasty", synonyms: [], color: "#bf360c" },
-  { id: "smoky", level: 2, parent_id: "roasted", name_ja: "スモーキー", name_en: "Smoky", synonyms: ["燻製"], color: "#e64a19" },
-  { id: "cereal-like", level: 2, parent_id: "roasted", name_ja: "シリアル系", name_en: "Cereal-like", synonyms: ["穀物"], color: "#ff5722" },
+  { id: "toasty", level: 2, parent_id: "roasted", name_ja: "トースト系", name_en: "Toasty", synonyms: [], color: "#A0522D" },
+  { id: "smoky", level: 2, parent_id: "roasted", name_ja: "スモーキー", name_en: "Smoky", synonyms: ["燻製"], color: "#6E2C20" },
+  { id: "cereal-like", level: 2, parent_id: "roasted", name_ja: "シリアル系", name_en: "Cereal-like", synonyms: ["穀物"], color: "#B06030" },
 
   // L3 — Toasty
   { id: "toast", level: 3, parent_id: "toasty", name_ja: "トースト", name_en: "Toast", synonyms: ["パン焼き"] },
@@ -155,12 +155,12 @@ export const flavors: FlavorNode[] = [
   // ============================================================
   // L1: Spices
   // ============================================================
-  { id: "spices", level: 1, parent_id: null, name_ja: "スパイス", name_en: "Spices", synonyms: ["香辛料"], color: "#f4511e" },
+  { id: "spices", level: 1, parent_id: null, name_ja: "スパイス", name_en: "Spices", synonyms: ["香辛料"], color: "#C1440E" },
 
   // L2
-  { id: "warm-spice", level: 2, parent_id: "spices", name_ja: "ウォームスパイス", name_en: "Warm Spice", synonyms: ["温かみ"], color: "#e64919" },
-  { id: "pungent-spice", level: 2, parent_id: "spices", name_ja: "パンジェントスパイス", name_en: "Pungent Spice", synonyms: ["刺激"], color: "#ff7043" },
-  { id: "sweet-spice", level: 2, parent_id: "spices", name_ja: "スウィートスパイス", name_en: "Sweet Spice", synonyms: [], color: "#ff8a65" },
+  { id: "warm-spice", level: 2, parent_id: "spices", name_ja: "ウォームスパイス", name_en: "Warm Spice", synonyms: ["温かみ"], color: "#B83C0A" },
+  { id: "pungent-spice", level: 2, parent_id: "spices", name_ja: "パンジェントスパイス", name_en: "Pungent Spice", synonyms: ["刺激"], color: "#A03020" },
+  { id: "sweet-spice", level: 2, parent_id: "spices", name_ja: "スウィートスパイス", name_en: "Sweet Spice", synonyms: [], color: "#D45A20" },
 
   // L3 — Warm Spice
   { id: "cinnamon", level: 3, parent_id: "warm-spice", name_ja: "シナモン", name_en: "Cinnamon", synonyms: ["桂皮"] },
@@ -180,12 +180,12 @@ export const flavors: FlavorNode[] = [
   // ============================================================
   // L1: Green & Vegetative
   // ============================================================
-  { id: "green-vegetative", level: 1, parent_id: null, name_ja: "グリーン & ベジタティブ", name_en: "Green & Vegetative", synonyms: ["青い", "植物的"], color: "#43a047" },
+  { id: "green-vegetative", level: 1, parent_id: null, name_ja: "グリーン & ベジタティブ", name_en: "Green & Vegetative", synonyms: ["青い", "植物的"], color: "#5A8C3C" },
 
   // L2
-  { id: "herbal", level: 2, parent_id: "green-vegetative", name_ja: "ハーバル", name_en: "Herbal", synonyms: ["ハーブ"], color: "#388e3c" },
-  { id: "grassy", level: 2, parent_id: "green-vegetative", name_ja: "グラッシー", name_en: "Grassy", synonyms: ["草"], color: "#2e7d32" },
-  { id: "vegetal", level: 2, parent_id: "green-vegetative", name_ja: "ベジタル", name_en: "Vegetal", synonyms: ["野菜的"], color: "#66bb6a" },
+  { id: "herbal", level: 2, parent_id: "green-vegetative", name_ja: "ハーバル", name_en: "Herbal", synonyms: ["ハーブ"], color: "#4A7A30" },
+  { id: "grassy", level: 2, parent_id: "green-vegetative", name_ja: "グラッシー", name_en: "Grassy", synonyms: ["草"], color: "#7AAB40" },
+  { id: "vegetal", level: 2, parent_id: "green-vegetative", name_ja: "ベジタル", name_en: "Vegetal", synonyms: ["野菜的"], color: "#8EBE50" },
 
   // L3 — Herbal
   { id: "mint", level: 3, parent_id: "herbal", name_ja: "ミント", name_en: "Mint", synonyms: ["ハッカ"] },
@@ -206,12 +206,12 @@ export const flavors: FlavorNode[] = [
   // ============================================================
   // L1: Sour & Fermented
   // ============================================================
-  { id: "sour-fermented", level: 1, parent_id: null, name_ja: "サワー & 発酵", name_en: "Sour & Fermented", synonyms: ["酸味", "発酵"], color: "#5c6bc0" },
+  { id: "sour-fermented", level: 1, parent_id: null, name_ja: "サワー & 発酵", name_en: "Sour & Fermented", synonyms: ["酸味", "発酵"], color: "#8A8E38" },
 
   // L2
-  { id: "bright-acid", level: 2, parent_id: "sour-fermented", name_ja: "ブライトアシッド", name_en: "Bright Acid", synonyms: ["明るい酸味"], color: "#3f51b5" },
-  { id: "winey", level: 2, parent_id: "sour-fermented", name_ja: "ワイニー", name_en: "Winey", synonyms: ["ワインのような"], color: "#5c6bc0" },
-  { id: "fermented", level: 2, parent_id: "sour-fermented", name_ja: "ファーメンテッド", name_en: "Fermented", synonyms: ["発酵感"], color: "#7986cb" },
+  { id: "bright-acid", level: 2, parent_id: "sour-fermented", name_ja: "ブライトアシッド", name_en: "Bright Acid", synonyms: ["明るい酸味"], color: "#B8B840" },
+  { id: "winey", level: 2, parent_id: "sour-fermented", name_ja: "ワイニー", name_en: "Winey", synonyms: ["ワインのような"], color: "#7A5C3E" },
+  { id: "fermented", level: 2, parent_id: "sour-fermented", name_ja: "ファーメンテッド", name_en: "Fermented", synonyms: ["発酵感"], color: "#8A8644" },
 
   // L3 — Bright Acid
   { id: "citric-acid", level: 3, parent_id: "bright-acid", name_ja: "クエン酸的", name_en: "Citric Acid", synonyms: ["シトリック"] },

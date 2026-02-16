@@ -8,9 +8,8 @@ import { useWheelInteraction } from "../../hooks/useWheelInteraction";
 
 export const FlavorWheel: React.FC = () => {
   const svgRef = useRef<SVGSVGElement>(null);
-  const segments = useMemo(() => computeLayout(), []);
-
   const focusedFlavorId = useFlavorStore((s) => s.focusedFlavorId);
+  const segments = useMemo(() => computeLayout(focusedFlavorId), [focusedFlavorId]);
   const selectedFlavorIds = useFlavorStore((s) => s.selectedFlavorIds);
   const lang = useFlavorStore((s) => s.lang);
 
@@ -21,8 +20,24 @@ export const FlavorWheel: React.FC = () => {
       ref={svgRef}
       viewBox={`0 0 ${VIEW_SIZE} ${VIEW_SIZE}`}
       className="flavor-wheel-svg"
-      style={{ width: "100%", maxWidth: 500, height: "auto" }}
+      style={{ width: "100%", height: "auto" }}
     >
+      <defs>
+        {/* Radial bevel: darker near center, lighter at rim → convex ring look */}
+        <radialGradient id="seg-bevel" cx={CENTER} cy={CENTER} r={295} gradientUnits="userSpaceOnUse">
+          <stop offset="15%" stopColor="#000" stopOpacity="0.10" />
+          <stop offset="45%" stopColor="#000" stopOpacity="0.0" />
+          <stop offset="80%" stopColor="#fff" stopOpacity="0.05" />
+          <stop offset="100%" stopColor="#fff" stopOpacity="0.14" />
+        </radialGradient>
+        {/* Top-down directional light */}
+        <linearGradient id="seg-light" x1="0" y1="0" x2="0" y2={VIEW_SIZE} gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#fff" stopOpacity="0.08" />
+          <stop offset="50%" stopColor="#fff" stopOpacity="0.0" />
+          <stop offset="100%" stopColor="#000" stopOpacity="0.06" />
+        </linearGradient>
+      </defs>
+
       {/* Background circle */}
       <circle
         cx={CENTER}

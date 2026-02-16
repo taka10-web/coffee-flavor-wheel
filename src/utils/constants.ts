@@ -10,7 +10,7 @@ export const RINGS = {
 } as const;
 
 // Animation
-export const FOCUS_SCALE = 1.08;
+export const FOCUS_SCALE = 1.03;
 export const TICK_MIN_INTERVAL_MS = 90;
 export const TAP_MAX_DISTANCE = 10;
 export const TAP_MAX_DURATION = 300;

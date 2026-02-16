@@ -3,9 +3,10 @@
   padding: 8px 12px;
   padding-bottom: calc(8px + var(--safe-bottom));
   background: var(--glass-bg);
-  backdrop-filter: blur(var(--glass-blur));
-  -webkit-backdrop-filter: blur(var(--glass-blur));
+  backdrop-filter: blur(var(--glass-blur)) saturate(1.3);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.3);
   border-top: 1px solid var(--glass-border);
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1), var(--glass-inset);
 }
 
 .chipbar-scroll {
@@ -25,8 +26,8 @@
   align-items: center;
   gap: 4px;
   padding: 6px 12px;
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: var(--surface-hover);
+  border: 1px solid var(--surface-border);
   border-radius: 20px;
   white-space: nowrap;
   cursor: pointer;
@@ -36,7 +37,7 @@
 }
 
 .chip:hover {
-  background: rgba(255, 255, 255, 0.15);
+  background: var(--surface-subtle);
 }
 
 .chip-label {
@@ -53,11 +54,11 @@
   font-size: 14px;
   line-height: 1;
   color: var(--text-secondary);
-  background: rgba(255, 255, 255, 0.1);
+  background: var(--surface-subtle);
   transition: background 150ms;
 }
 
 .chip-remove:hover {
-  background: rgba(255, 255, 255, 0.25);
+  background: var(--surface-hover);
   color: var(--text-primary);
 }

@@ -2,6 +2,7 @@ import React from "react";
 import { useFlavorStore } from "../../store/useFlavorStore";
 import { getNode, getPath, getSiblings, resolveColor } from "../../utils/flavorTree";
 import { tips } from "../../data/tips";
+import { lexiconMap } from "../../data/lexicon";
 
 interface FlavorDetailProps {
   flavorId: string;
@@ -25,6 +26,9 @@ export const FlavorDetail: React.FC<FlavorDetailProps> = ({ flavorId, onClose })
 
   const name = lang === "ja" ? node.name_ja : node.name_en;
   const altName = lang === "ja" ? node.name_en : node.name_ja;
+
+  // Lexicon entry (L3 only)
+  const lexEntry = node.level === 3 ? lexiconMap.get(flavorId) : undefined;
 
   // Find matching tip
   const tip = tips.find(
@@ -89,6 +93,64 @@ export const FlavorDetail: React.FC<FlavorDetailProps> = ({ flavorId, onClose })
             ))}
           </div>
         </div>
+      )}
+
+      {/* Lexicon: What is it? / Definition / When to use / References / Beginner tip */}
+      {lexEntry && (
+        <>
+          {lexEntry.what_is_ja && (
+            <div className="detail-section">
+              <div className="detail-section-label">
+                {lang === "ja" ? "これは何？" : "What Is It?"}
+              </div>
+              <p className="detail-lexicon-text">
+                {lang === "ja" ? lexEntry.what_is_ja : lexEntry.what_is_en}
+              </p>
+            </div>
+          )}
+
+          <div className="detail-section">
+            <div className="detail-section-label">
+              {lang === "ja" ? "コーヒーにおける定義" : "Definition in Coffee"}
+            </div>
+            <p className="detail-lexicon-text">
+              {lang === "ja" ? lexEntry.definition_ja : lexEntry.definition_en}
+            </p>
+          </div>
+
+          <div className="detail-section">
+            <div className="detail-section-label">
+              {lang === "ja" ? "いつ使う？" : "When to Use"}
+            </div>
+            <p className="detail-lexicon-text">
+              {lang === "ja" ? lexEntry.when_to_use_ja : lexEntry.when_to_use_en}
+            </p>
+          </div>
+
+          {(lang === "ja" ? lexEntry.references_ja : lexEntry.references_en).length > 0 && (
+            <div className="detail-section">
+              <div className="detail-section-label">
+                {lang === "ja" ? "基準サンプル" : "Reference Samples"}
+              </div>
+              <div className="detail-tags">
+                {(lang === "ja" ? lexEntry.references_ja : lexEntry.references_en).map((ref, i) => (
+                  <span key={i} className="detail-tag">{ref}</span>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {lexEntry.tip_ja && (
+            <div className="detail-section detail-lexicon-tip">
+              <div className="detail-section-label">
+                {lang === "ja" ? "初心者ヒント" : "Beginner Tip"}
+              </div>
+              <p className="detail-lexicon-text">
+                {lang === "ja" ? lexEntry.tip_ja : lexEntry.tip_en}
+              </p>
+            </div>
+          )}
+        </>
       )}
 
       {/* Siblings */}

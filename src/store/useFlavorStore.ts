@@ -22,6 +22,12 @@ interface FlavorStore {
 
   lang: "ja" | "en";
   toggleLang: () => void;
+
+  theme: "dark" | "light";
+  toggleTheme: () => void;
+
+  viewMode: "wheel" | "lexicon";
+  setViewMode: (mode: "wheel" | "lexicon") => void;
 }
 
 const detectLang = (): "ja" | "en" => {
@@ -61,6 +67,13 @@ export const useFlavorStore = create<FlavorStore>()(
       lang: detectLang(),
       toggleLang: () =>
         set((s) => ({ lang: s.lang === "ja" ? "en" : "ja" })),
+
+      theme: "dark",
+      toggleTheme: () =>
+        set((s) => ({ theme: s.theme === "dark" ? "light" : "dark" })),
+
+      viewMode: "wheel",
+      setViewMode: (mode) => set({ viewMode: mode }),
     }),
     {
       name: "coffee-flavor-wheel",
@@ -68,6 +81,7 @@ export const useFlavorStore = create<FlavorStore>()(
         selectedFlavorIds: state.selectedFlavorIds,
         soundEnabled: state.soundEnabled,
         lang: state.lang,
+        theme: state.theme,
       }),
     }
   )
